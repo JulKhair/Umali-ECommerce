@@ -1,0 +1,27 @@
+.product-card {
+  height: 100%;
+}
+
+#summary p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.card-img-top {
+  height: 150px;
+  object-fit: cover;
+}
+
+body {
+  background-color: #121212;
+  color: white;
+}
+
+.card {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+.table {
+  color: white;
+}
